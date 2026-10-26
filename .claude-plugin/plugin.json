@@ -1,0 +1,25 @@
+{
+  "name": "luthor",
+  "displayName": "Luthor",
+  "version": "1.0.0",
+  "description": "AI-assisted marketing compliance pre-review for RIAs and their agencies: submit drafts and URLs to Luthor, read findings, suggest approved disclosures, brief copywriters, and route content to human compliance review.",
+  "author": {
+    "name": "Luthor",
+    "url": "https://luthor.ai"
+  },
+  "homepage": "https://luthor.ai",
+  "repository": "https://github.com/Luthor-Org/luthor-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["compliance", "marketing", "sec-marketing-rule", "finra", "ria", "review", "disclosures"],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "luthor": {
+      "type": "http",
+      "url": "https://app.luthorapp.com/api/v1/mcp"
+    }
+  },
+  "documentationUrl": "https://app.luthorapp.com/api-docs/index.html#mcp-connect",
+  "supportUrl": "https://www.luthor.ai/contact",
+  "privacyPolicyUrl": "https://luthor.ai/privacy-policy",
+  "termsOfServiceUrl": "https://luthor.ai/terms"
+}
