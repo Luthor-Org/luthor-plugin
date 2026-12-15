@@ -18,13 +18,20 @@ Luthor's AI output is a pre-review. Final approval always stays with your firm's
 
 ## Install
 
-**Claude (claude.ai, Desktop, Cowork):** add Luthor from the directory under Customize → Plugins, then connect it from the plugin's Connectors tab.
+**Claude (claude.ai, Desktop, Cowork):** add Luthor AI from the directory under Customize → Plugins, then connect it from the plugin's Connectors tab.
 
 **Claude Code:**
 
 ```bash
 claude plugin marketplace add Luthor-Org/luthor-plugin
-claude plugin install luthor@luthor
+claude plugin install luthor-ai@luthor-ai
+```
+
+If you installed the plugin earlier as `luthor@luthor`, it was renamed to `luthor-ai` and that install no longer updates. Remove it with the commands below, then run the two install commands above:
+
+```bash
+claude plugin uninstall luthor@luthor
+claude plugin marketplace remove luthor
 ```
 
 **ChatGPT and Codex:** add Luthor from the ChatGPT plugin directory.

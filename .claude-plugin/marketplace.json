@@ -1,13 +1,13 @@
 {
-  "name": "luthor",
+  "name": "luthor-ai",
   "description": "Luthor's official plugins for marketing compliance review.",
   "owner": {
-    "name": "Luthor",
+    "name": "Luthor AI, Inc.",
     "url": "https://luthor.ai"
   },
   "plugins": [
     {
-      "name": "luthor",
+      "name": "luthor-ai",
       "source": "./",
       "description": "AI-assisted marketing compliance pre-review with Luthor."
     }
